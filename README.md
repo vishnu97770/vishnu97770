@@ -27,7 +27,7 @@
 <img src="https://skillicons.dev/icons?i=fastapi,postgres,redis" alt="FastAPI, PostgreSQL, Redis" />
 
 **DevOps & Tools**<br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,githubactions,git" alt="Docker, Kubernetes, Linux, GitHub Actions, Git" />
+<img src="https://skillicons.dev/icons?i=docker,linux,githubactions,git" alt="Docker, Linux, GitHub Actions, Git" />
 
 **Frontend & Mobile**<br/>
 <img src="https://skillicons.dev/icons?i=react,vite,flutter,dart" alt="React, Vite, Flutter, Dart" />
